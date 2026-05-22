@@ -1,0 +1,9 @@
+[project]
+name = "agent-harness-george"
+version = "0.2.0"
+description = "Educational but working mini Agent Harness"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["agent_harness"]

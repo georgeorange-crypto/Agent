@@ -1,0 +1,3 @@
+{"id":"calc_file","input":"计算 12*12，并说明结果。","must_contain":["144"]}
+{"id":"concept","input":"用一句话解释 Tool 和 Skill 的区别。","must_contain":["Tool","Skill"]}
+{"id":"write_note","input":"创建 notes/result.md，内容包含 done。","workspace_setup":{"notes/.keep":""},"expected_files":["notes/result.md"],"must_contain":["done"],"expected_tool_calls":["write_text"],"max_steps":6}
